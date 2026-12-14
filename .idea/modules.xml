@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Dzien10/Dzien10.iml" filepath="$PROJECT_DIR$/Dzien10/Dzien10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dzien2/Dzien2.iml" filepath="$PROJECT_DIR$/Dzien2/Dzien2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dzien3/Dzien3.iml" filepath="$PROJECT_DIR$/Dzien3/Dzien3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dzien4/Dzien4.iml" filepath="$PROJECT_DIR$/Dzien4/Dzien4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dzien5/Dzien5.iml" filepath="$PROJECT_DIR$/Dzien5/Dzien5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dzien6/Dzien6.iml" filepath="$PROJECT_DIR$/Dzien6/Dzien6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dzien7/Dzien7.iml" filepath="$PROJECT_DIR$/Dzien7/Dzien7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dzien8/Dzien8.iml" filepath="$PROJECT_DIR$/Dzien8/Dzien8.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Dzien9/Dzien9.iml" filepath="$PROJECT_DIR$/Dzien9/Dzien9.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Zadania adventofcode.iml" filepath="$PROJECT_DIR$/.idea/Zadania adventofcode.iml" />
+      <module fileurl="file://$PROJECT_DIR$/dzien1/dzien1.iml" filepath="$PROJECT_DIR$/dzien1/dzien1.iml" />
+    </modules>
+  </component>
+</project>
